@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript-Loops-Assignment-for-Loop-and-while-Loop</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    //     for Loop Tasks
+    // Print numbers from 1 to 10 using a for loop
+    // Print all even numbers from 1 to 20
+    // Write a program to display the multiplication table of 5
+    // Calculate the sum of numbers from 1 to 50
+    // Print numbers in reverse order (10 to 1)
+    // while Loop Tasks
+    // Print numbers from 1 to 10 using a while loop
+    // Print all odd numbers from 1 to 20
+    // Calculate the sum of numbers from 1 to 100
+    // Print numbers in reverse order (10 to 1)
+    // Create a password checker that keeps asking the user until they enter the correct password (admin123)
+
+    // Task by For Loop
+    // Q : 1
+
+    for (let n = 1; n <= 10; n++) {
+        console.log(n);
+    }
+
+    console.log();
+
+    console.log("******************X******************X******************");
+
+    // Q : 2
+    for (let n = 2; n <= 20; n += 2) {
+        console.log(n);
+    }
+
+    console.log("******************X******************X******************");
+
+    // Q 3
+    for (let n = 2; n <= 20; n += 2) {
+        console.log(n);
+    }
+
+    console.log("******************X******************X******************");
+
+    // Q 4
+    sum = 0;
+
+    for (let n = 1; n <= 50; n++) {
+        sum += n;
+    }
+
+    console.log("Sum:", sum);
+
+    console.log("******************X******************X******************");
+
+    // Q 5
+    for (let n = 10; n >= 1; n--) {
+        console.log(n);
+    }
+
+    console.log("******************X******************X******************");
+
+    // Tasks By While Loop
+
+    // Q 6
+    let n1 = 1;
+    while (n1 <= 10) {
+        console.log(n1);
+        n1++;
+    }
+
+    console.log("******************X******************X******************");
+
+    // Q 7
+
+    let n2 = 1;
+
+    while (n2 <= 20) {
+        console.log(n2);
+        n2 += 2;
+    }
+
+    console.log("******************X******************X******************");
+
+    // Q 8
+
+    let n3 = 1;
+    let sum = 0;
+
+    while (n3 <= 100) {
+        sum += n3;
+        n3++;
+    }
+
+    console.log("******************X******************X******************");
+
+    console.log("Sum:", sum);
+
+    // Q 9
+
+    let n = 10;
+
+    while (n >= 1) {
+        console.log(n);
+        n--;
+    }
+
+    console.log("******************X******************X******************");
+
+    // Q 10
+
+    let password = "";
+
+    while (password !== "admin123") {
+        password = prompt("Enter password:");
+    }
+
+    console.log("Access granted!");
+
+    console.log("******************X******************X******************")
+</script>
+
+</html>
